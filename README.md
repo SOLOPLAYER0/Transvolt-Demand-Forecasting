@@ -170,6 +170,12 @@ As a result, the model cannot reliably predict **rare extreme demand spikes** no
 │   ├── 01_Data_Understanding_and_EDA.ipynb
 │   ├── 02_Feature_Engineering.ipynb
 │   └── 03_Model_Training_and_Evaluation.ipynb
+│   
+├── 📁 images/
+│   ├── demand_distribution.png
+│   ├── feature_importance.png
+│   ├── promotion_effect.png
+│   └── actual_vs_predicted.png
 │
 ├── 📁 data/
 │   ├── demand.csv
