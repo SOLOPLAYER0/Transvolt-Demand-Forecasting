@@ -117,6 +117,9 @@ Data Understanding → EDA → Feature Engineering → Model Training → Evalua
 **XGBoost Regressor**
  
 A **time-based validation strategy** was used — the final **8 weeks** of historical data were held out as the validation set, ensuring no future data leakage during training.
+
+**Why XGBoost?**
+XGBoost was chosen because it effectively models complex, non-linear relationships between historical demand, promotions, and calendar features. It also performs well on structured tabular data while handling feature interactions with minimal preprocessing.
  
 ---
  
